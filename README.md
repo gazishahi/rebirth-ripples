@@ -16,7 +16,7 @@
 
 ## Requirements
 
-- **Game version:** Steam PC version, update 1.004. On any other game version the mod switches itself off and the game runs as normal (see [After a game update](#after-a-game-update)).
+- **Game version:** Steam PC version, update 1.005 or 1.004. On any other game version the mod switches itself off and the game runs as normal (see [After a game update](#after-a-game-update)).
 - **An ASI loader:** [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader). You already have one if you use FF7RebirthFix, which installs it as `dsound.dll`.
 - **Recommended: ShaderInjector** with its shader pack. With it, the ocean and rivers keep ShaderInjector's refraction and caustics, plus Rebirth Ripples' open-water whitecaps and fine wave detail. Without it, everything else still works; the water surface uses the game's own shading (no open-water whitecaps).
 - **System:** Windows 10 or 11, DirectX 12.
@@ -70,7 +70,7 @@ To try anyway, set one of these in `RebirthRipples.ini`:
 ## Compatibility
 
 - **Tested with** ShaderInjector (recommended, see [Requirements](#requirements)), FF7RebirthFix, HDR and DLSS frame generation (dlssg_for_sm86).
-- **Final Foliage Reenabled:** a different file and no overlapping hooks, so they should run together. Not yet tested side by side.
+- **Final Foliage Reenabled:** tested side by side on game update 1.005.
 - **One copy only:** only one copy of Rebirth Ripples can run; a second copy switches itself off.
 
 ## Something wrong?

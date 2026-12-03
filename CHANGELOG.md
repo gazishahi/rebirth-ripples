@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0 (2026-12-03)
+
+Adds support for game update 1.005. Update 1.004 is still supported; the mod detects which one is installed.
+
+### Game update 1.005
+- The ocean, swimming on the waves, wakes, wading, the river current, weapon splashes and wet characters all work on 1.005.
+- Rivers, lakes and swamps get their waves even where the game no longer draws the sea in the background.
+- The game's own grey swim disc is hidden again under the simulated waves.
+
+### Changes
+- Chocobo wakes are lighter: the bow spray is gone, the white water around the chest is reduced, and it settles quickly once the Chocobo stops.
+- Wet characters now work reliably in and near rivers and lakes.
+- Tested alongside Final Foliage Reenabled.
+
 ## 1.0.0 (2026-11-25)
 
 First release, for the Steam version of FINAL FANTASY VII REBIRTH, update 1.004.
