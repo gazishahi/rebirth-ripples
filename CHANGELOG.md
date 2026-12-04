@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.1 (2026-12-04)
+
+Fixes for problems players reported with 1.1.0. To update, replace `RebirthRipples.asi`; your settings are kept.
+
+### Fixes
+- The download unpacks into proper folders again. The 1.1.0 zip made some unzip tools create one file named `End\Binaries\Win64\RebirthRipples.asi`.
+- Wet characters work alongside D3D12 wrapper mods such as DX12 Async Shader Compile (`d3d12.dll`). Rebirth Ripples now hooks the system's DirectX 12 underneath them.
+- If the simulated ocean isn't what's being drawn (for example when another mod changes the water), swimming and floating keep the game's own waves, so the water line no longer ends up above a swimmer's head.
+
+### Install
+- Clearer install steps for the ASI loader: keep ShaderInjector's `dsound.dll`, and install Ultimate ASI Loader as `winhttp.dll` if you need one. See the README.
+- At start-up the mod checks for the two most common setup problems (ShaderInjector installed but not running, two ASI loaders) and says so in the corner note.
+
+### For bug reports
+- The log now names the ASI loader in use, ShaderInjector's state, and the order in which mods hook DirectX 12.
+
 ## 1.1.0 (2026-12-03)
 
 Adds support for game update 1.005. Update 1.004 is still supported; the mod detects which one is installed.
